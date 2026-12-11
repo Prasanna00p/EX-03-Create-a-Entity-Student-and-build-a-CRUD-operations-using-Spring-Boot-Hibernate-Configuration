@@ -1,7 +1,7 @@
 # Exp 03 - Student Entity and CRUD Operations using Spring Boot Hibernate
 
-## Name: SAI SANJAY R
-## Register Number: 212223040178
+## Name: PRASANNA M
+## Register Number: 212223040151
 
 ## AIM
 
